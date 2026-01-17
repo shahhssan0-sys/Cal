@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+<main>
+ <div class="boder">
+<input type="text" id="display">
+
+
+
+  <!-- Row 1 -->
+  <div class="top-row">
+    <button class="box" onclick="getValue('/')">%</button>
+    <button class="box" onclick="getValue('CE')">CE</button>
+    <button class="box" onclick="clearAll('C')">C</button>
+    <button class="box" onclick="backSpace('X')">⌫</button>
+    <button class="box" onclick="getValue('%')">÷</button>
+  </div>
+
+  <!-- Row 2 -->
+  <div class="top-row">
+    <button class="box"onclick="getValue('1/x')">1/x</button>
+    <button class="box"  onclick="getValue('x²')">x²</button>
+    <button class="box" onclick="getValue('√x')">√x</button>
+    <button class="box" onclick="getValue('+')">±</button>
+    <button class="box" onclick="getValue('*')">×</button>
+  </div>
+
+  <!-- Row 3 -->
+  <div class="top-row">
+    <button class="box" onclick="getValue('7')">7</button>
+    <button class="box" onclick="getValue('8')">8</button>
+    <button class="box" onclick="getValue('9')">9</button>
+    <button class="box" onclick="getValue('-')">−</button>
+  </div>
+
+  <!-- Row 4 -->
+  <div class="top-row">
+    <button class="box" onclick="getValue('4')">4</button>
+    <button class="box" onclick="getValue('5')">5</button>
+    <button class="box" onclick="getValue('6')">6</button>
+    <button class="box" onclick="getValue('+')">+</button>
+  </div>
+
+  <!-- Row 5 -->
+  <div class="top-row">
+    <button class="box" onclick="getValue('1')">1</button>
+    <button class="box" onclick="getValue('2')">2</button>
+    <button class="box" onclick="getValue('3')">3</button>
+    <button class="box" onclick="calculate('=')">=</button>
+  </div>
+
+  <!-- Row 6 -->
+  <div class="top-row">
+    <button class="box" onclick="getValue('0')">0</button>
+    <button class="box" onclick="getValue('.')">.</button>
+  </div>
+</div>
+</main>
+  </main>
+</body>
+<script>
+  function getValue(val){
+    var getValue = document.getElementById("display")
+     display.value += val;
+  }
+  function calculate(){
+    display.value= eval(display.value)
+  }
+   function clearAll(){
+    display.value= "";
+  }
+  function backSpace(){
+    const display = document.getElementById('display');
+    display.value=display.value .slice(0,-1);
+  }
+</script>
+</html>
